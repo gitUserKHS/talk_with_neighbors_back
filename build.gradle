@@ -7,7 +7,7 @@ plugins {
 group = 'com.talkwithneighbors'
 version = '0.0.1-SNAPSHOT'
 
-ext['jackson-bom.version'] = '2.21.5'
+ext['jackson-bom.version'] = '2.21.6'
 ext['logback.version'] = '1.5.35'
 // Spring Boot 3.5.16이 관리하는 4.1.135.Final에는 Trivy가 HIGH로 잡는 CVE가 다섯 건 있다.
 // netty-codec의 무한 루프(CVE-2026-59901), netty-codec-http의 SPDY 서비스 거부
